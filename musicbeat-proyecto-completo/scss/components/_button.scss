@@ -1,0 +1,53 @@
+@use '../abstracts/variables' as *;
+@use '../abstracts/mixins' as *;
+
+.btn {
+  @include flex-center;
+  display: inline-flex;
+  gap: $space-8;
+  height: $btn-height;
+  padding: 0 $space-32;
+  border: 0;
+  border-radius: $radius-12;
+  font-family: $font-body;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 24px;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background 0.2s;
+  @include focus-ring;
+
+  &--primary {
+    background: $primary;
+    color: $background;
+    &:hover { background: $primary-hover; }
+  }
+
+  &--secondary {
+    border: 2px solid $secondary;
+    background: transparent;
+    color: $text;
+    &:hover { background: rgba($secondary, 0.15); }
+  }
+
+  &--block { display: flex; width: 100%; }
+
+  &:disabled { opacity: 0.4; cursor: not-allowed; }
+}
+
+.icon-btn {
+  @include flex-center;
+  flex: none;
+  width: $touch-size;
+  height: $touch-size;
+  padding: 0;
+  border: 1px solid $secondary;
+  border-radius: $radius-8;
+  background: transparent;
+  color: $text;
+  @include focus-ring;
+  &:hover { border-color: $accent; color: $accent; }
+}
+
+.icon { width: 24px; height: 24px; }

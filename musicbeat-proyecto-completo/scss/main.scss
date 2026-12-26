@@ -1,0 +1,18 @@
+// Compilar: sass scss/main.scss css/style.css
+@use 'abstracts/variables';
+@use 'abstracts/functions';
+@use 'abstracts/mixins';
+
+@use 'base/reset';
+@use 'base/typography';
+
+@use 'layout/container';
+@use 'layout/header';
+@use 'layout/hero';
+@use 'layout/info';
+@use 'layout/footer';
+
+@use 'components/button';
+@use 'components/badge';
+@use 'components/card';
+@use 'components/form';

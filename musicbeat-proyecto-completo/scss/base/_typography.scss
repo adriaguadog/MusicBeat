@@ -1,0 +1,40 @@
+@use '../abstracts/variables' as *;
+@use '../abstracts/mixins' as *;
+
+// Escala móvil (Mobile-390) y, desde tablet, la escala de escritorio.
+h1, h2, h3 { font-family: $font-display; font-weight: 400; }
+
+h1 { font-size: 36px; line-height: 44px; }
+h2 { font-size: 28px; line-height: 36px; }
+h3 { font-size: 20px; line-height: 28px; }
+
+@include respond(tablet) {
+  h1 { font-size: 56px; line-height: 64px; }
+  h2 { font-size: 40px; line-height: 48px; }
+  h3 { font-size: 24px; line-height: 32px; }
+}
+
+.accent { color: $accent; }
+
+.br-desktop { display: none; }
+@include respond(desktop) { .br-desktop { display: inline; } }
+
+.eyebrow {
+  display: flex;
+  align-items: center;
+  gap: $space-8;
+  color: $accent;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 20px;
+  text-transform: uppercase;
+
+  &::before {
+    content: '';
+    flex: none;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: $primary;
+  }
+}

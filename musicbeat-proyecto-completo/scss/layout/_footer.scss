@@ -1,0 +1,31 @@
+@use '../abstracts/variables' as *;
+@use '../abstracts/mixins' as *;
+
+.footer {
+  padding-bottom: $space-32;
+
+  &__body {
+    @include stack($space-24);
+    padding-top: $space-24;
+    border-top: 1px solid $secondary;
+  }
+
+  &__main {
+    @include stack($space-24);
+    align-items: center;
+
+    @include respond(desktop) { flex-direction: row; justify-content: space-between; }
+  }
+
+  &__links { display: flex; gap: $space-24; }
+  &__social { display: flex; gap: $space-8; }
+
+  &__copy {
+    color: $muted;
+    font-size: 14px;
+    line-height: 20px;
+    text-align: center;
+
+    @include respond(desktop) { text-align: left; }
+  }
+}

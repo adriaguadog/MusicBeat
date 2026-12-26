@@ -1,0 +1,43 @@
+// Tokens exportados de Figma (página Design System)
+
+// Colores
+$primary: #ff7a3d;       // var(--color-primary)
+$primary-hover: #ff9a66;
+$secondary: #9b5cff;     // var(--color-secondary)
+$accent: #fff3b0;        // var(--color-accent)
+$background: #1b1038;    // var(--color-background)
+$surface: #2a1a52;       // var(--color-surface)
+$text: #fff1e6;          // var(--color-text)
+$muted: #cdbfe6;         // var(--color-muted)
+$border: #8a6fc4;        // var(--color-border)
+
+// Tipografía
+$font-display: 'Righteous', sans-serif;
+$font-body: 'Nunito Sans', sans-serif;
+
+// Espaciado (var(--space-*))
+$space-4: 4px;
+$space-8: 8px;
+$space-16: 16px;
+$space-24: 24px;
+$space-32: 32px;
+$space-64: 64px;
+$space-96: 96px;
+
+// Radios (var(--radius-*))
+$radius-8: 8px;
+$radius-12: 12px;
+$radius-pill: 999px;
+
+// Efectos
+$shadow-card: 0 8px 24px rgba(0, 0, 0, 0.35); // Card/Shadow
+
+// Dimensiones
+$container-max: 1200px;
+$form-max: 560px;
+$btn-height: 56px;
+$touch-size: 44px;
+
+// Breakpoints (Mobile-390, Tablet-768, Desktop-1440)
+$bp-tablet: 768px;
+$bp-desktop: 1024px;

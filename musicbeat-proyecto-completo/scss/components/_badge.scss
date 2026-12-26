@@ -1,0 +1,13 @@
+@use '../abstracts/variables' as *;
+
+.badge {
+  align-self: flex-start;
+  padding: ($space-4 - 1px) (12px - 1px); // 28 px de alto con el borde de 1 px
+  border: 1px solid $secondary;
+  border-radius: $radius-pill;
+  background: $background;
+  color: $accent;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 20px;
+}

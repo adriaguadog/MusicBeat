@@ -1,0 +1,60 @@
+@use '../abstracts/variables' as *;
+@use '../abstracts/functions' as *;
+@use '../abstracts/mixins' as *;
+
+.card {
+  @include stack($space-16);
+  // Medidas de Figma: 336 px de imagen (trazo restado en horizontal) y 24 px verticales
+  padding: $space-24 (20px - 1px);
+  border: 1px solid $secondary;
+  border-radius: $radius-12;
+  background: $surface;
+  box-shadow: $shadow-card;
+  transition: transform 0.2s;
+
+  &:hover { transform: translateY(-4px); }
+
+  @include respond(tablet) { padding: $space-24 ($space-24 - 1px); }
+
+  &__image {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 336 / 189;
+    border-radius: $radius-8;
+    background: $background;
+    object-fit: cover;
+  }
+
+  &__text { color: $muted; }
+
+  &__link {
+    display: flex;
+    align-items: center;
+    height: space(11);
+    margin-top: auto;
+    color: $primary;
+    font-weight: 700;
+    line-height: 24px;
+    text-decoration: none;
+    @include focus-ring;
+  }
+
+  // Cambio de requisitos (letra H): variante Featured
+  &--featured {
+    border: 2px solid $primary;
+    padding: ($space-24 - 2px) (20px - 2px); // Featured: altura sin trazo, como en Figma
+    @include respond(tablet) { padding: $space-24 - 2px; }
+
+    .badge { padding: $space-4 12px; border: 0; background: $accent; color: $background; }
+    .btn { align-self: flex-start; margin-top: auto; }
+  }
+}
+
+.cards-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: $space-16;
+
+  @include respond(tablet) { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: $space-24; }
+  @include respond(desktop) { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}

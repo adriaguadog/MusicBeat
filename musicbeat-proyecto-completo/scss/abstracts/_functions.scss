@@ -1,0 +1,9 @@
+// space(11) → 44px. Escala base 4 px, como los tokens de Figma.
+@function space($n) {
+  @return $n * 4px;
+}
+
+// Ancho útil del contenedor: 100% menos los márgenes laterales.
+@function gutter($margin) {
+  @return calc(100% - #{$margin * 2});
+}

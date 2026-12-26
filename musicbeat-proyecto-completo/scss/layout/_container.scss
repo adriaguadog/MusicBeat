@@ -1,0 +1,20 @@
+@use '../abstracts/variables' as *;
+@use '../abstracts/functions' as *;
+@use '../abstracts/mixins' as *;
+
+// Márgenes laterales: 20 px móvil, 32 px tablet, 120 px en 1440 (contenido de 1200).
+.container {
+  width: min(#{gutter(20px)}, $container-max);
+  margin-inline: auto;
+
+  @include respond(tablet) { width: min(#{gutter(32px)}, $container-max); }
+}
+
+.section {
+  padding: $space-64 0;
+  @include respond(tablet) { padding: $space-96 0; }
+
+  &__stack { @include stack($space-32); }
+  &__head { @include stack($space-8); }
+  &__text { color: $muted; }
+}
